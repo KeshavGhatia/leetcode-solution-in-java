@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
+| [3903-smallest-stable-index-i](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/3903-smallest-stable-index-i) |
 ## Array
 |  |
 | ------- |
@@ -41,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3875-construct-uniform-parity-array-i](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/3876-construct-uniform-parity-array-ii) |
+| [3903-smallest-stable-index-i](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/3903-smallest-stable-index-i) |
 ## Hash Table
 |  |
 | ------- |

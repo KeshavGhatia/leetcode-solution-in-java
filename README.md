@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0115-distinct-subsequences](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0115-distinct-subsequences) |
+| [0940-distinct-subsequences-ii](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0940-distinct-subsequences-ii) |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
 ## Prefix Sum
 |  |
@@ -79,4 +80,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0115-distinct-subsequences](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0115-distinct-subsequences) |
+| [0940-distinct-subsequences-ii](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0940-distinct-subsequences-ii) |
 <!---LeetCode Topics End-->

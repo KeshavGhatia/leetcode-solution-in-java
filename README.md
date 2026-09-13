@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0835-image-overlap](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0835-image-overlap) |
 | [3483-unique-3-digit-even-numbers](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/3483-unique-3-digit-even-numbers) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/3532-path-existence-queries-in-a-graph-i) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/3568-minimum-moves-to-clean-the-classroom) |
@@ -82,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0835-image-overlap](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0835-image-overlap) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 ## Dynamic Programming
 |  |

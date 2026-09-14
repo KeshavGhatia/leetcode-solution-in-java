@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0070-climbing-stairs) |
+| [0836-rectangle-overlap](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0836-rectangle-overlap) |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
 | [3871-count-commas-in-range-ii](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/3871-count-commas-in-range-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/3875-construct-uniform-parity-array-i) |
@@ -103,4 +104,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3483-unique-3-digit-even-numbers](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/3483-unique-3-digit-even-numbers) |
+## Geometry
+|  |
+| ------- |
+| [0836-rectangle-overlap](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0836-rectangle-overlap) |
 <!---LeetCode Topics End-->

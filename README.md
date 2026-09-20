@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0198-house-robber](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0198-house-robber) |
 | [0835-image-overlap](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0835-image-overlap) |
 | [3483-unique-3-digit-even-numbers](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/3483-unique-3-digit-even-numbers) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/3532-path-existence-queries-in-a-graph-i) |
@@ -92,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0070-climbing-stairs](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0070-climbing-stairs) |
 | [0115-distinct-subsequences](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0115-distinct-subsequences) |
+| [0198-house-robber](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0198-house-robber) |
 | [0940-distinct-subsequences-ii](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0940-distinct-subsequences-ii) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 ## Memoization

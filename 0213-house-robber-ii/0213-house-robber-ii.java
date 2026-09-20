@@ -1,28 +1,28 @@
 class Solution {
-    int end=1;
     public int rob(int[] nums) {
         int n=nums.length;
         if(n==1) return nums[0];
         int[] dp=new int[n];
-        Arrays.fill(dp,-1);
-        int first=helper(n-1,nums,dp);
-        end=0;
-        Arrays.fill(dp,-1);
-        int sec=helper(n-2,nums,dp);
+        int[] dpp=new int[n];
+        int first=0,sec=0,k=0,j=0;
+
+        for(int i=0;i<n;i++){
+            if(i!=0) dp[k++]=nums[i];
+            if(i!=n-1) dpp[j++]=nums[i];
+        }
+        first=helper(nums,dp);
+        sec=helper(nums,dpp);
         return Math.max(first,sec);
     }
-    int helper(int ind,int[] nums,int[] dp){
-        if(end==1){
-            if(ind==1) return nums[1];
-            if(ind==0) return 0;
+    int helper(int[] nums,int[] x){
+        int n=x.length-1;
+        int prev=x[0],prevv=0;
+        for(int i=1;i<n;i++){
+            int pick=x[i]+(i-2<0 ? 0 : prevv);
+            int not_pick=prev;
+            prevv=prev;
+            prev=Math.max(pick,not_pick);
         }
-        else{
-            if(ind==0) return nums[0];
-        }
-        if(ind<0) return 0;
-        if(dp[ind]!=-1) return dp[ind];
-        int pick=helper(ind-2,nums,dp)+nums[ind];
-        int not_pick=helper(ind-1,nums,dp);
-        return dp[ind]=Math.max(pick,not_pick);
+        return prev;
     }
 }

@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Math
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0070-climbing-stairs) |
 | [0836-rectangle-overlap](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0836-rectangle-overlap) |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
@@ -92,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Dynamic Programming
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0070-climbing-stairs) |
 | [0115-distinct-subsequences](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0115-distinct-subsequences) |
 | [0198-house-robber](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0198-house-robber) |
@@ -122,4 +124,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->

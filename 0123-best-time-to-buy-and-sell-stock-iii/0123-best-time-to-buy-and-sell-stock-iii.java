@@ -1,16 +1,26 @@
 class Solution {
     public int maxProfit(int[] prices) {
         int n=prices.length;
-        int[][][] dp=new int[n][2][2];
-        for(int[][] i : dp) for(int[] j : i) Arrays.fill(j,-1);
-        return helper(0,1,0,prices,dp);
-    }
-    int helper(int ind,int buy,int count,int[] prices,int[][][] dp){
-        if(ind>=prices.length || count>=2) return 0;
-        if(dp[ind][buy][count]!=-1) return dp[ind][buy][count];
-        int profit=0;
-        if(buy==1) profit=Math.max(helper(ind+1,0,count,prices,dp)-prices[ind],helper(ind+1,1,count,prices,dp));
-        else profit=Math.max(helper(ind+1,1,count+1,prices,dp)+prices[ind],helper(ind+1,0,count,prices,dp));
-        return dp[ind][buy][count]=profit;
+        // int[][] next=new int[2][3];
+        int[] next_buy=new int[3];
+        // int next_buy_1;
+        int[] next_notbuy=new int[3];
+        // int next_notbuy_1;
+        int[] curr_buy=new int[3];
+        // int curr_buy_1;
+        int[] curr_notbuy=new int[3];
+        // int curr_notbuy_1;
+
+        for(int ind=n-1;ind>=0;ind--){
+            for(int count=0;count<=1;count++){
+                curr_buy[count]=Math.max(next_notbuy[count]-prices[ind],next_buy[count]);
+                curr_notbuy[count]=Math.max(next_buy[count+1]+prices[ind],next_notbuy[count]);
+            }
+            for(int y=0;y<3;y++){
+                next_buy[y]=curr_buy[y];
+                next_notbuy[y]=curr_notbuy[y];
+            }
+        }
+        return next_buy[0];
     }
 }

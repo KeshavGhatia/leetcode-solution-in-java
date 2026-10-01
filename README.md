@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0198-house-robber](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0213-house-robber-ii) |
+| [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0835-image-overlap](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0835-image-overlap) |
 | [0931-minimum-falling-path-sum](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0931-minimum-falling-path-sum) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/1277-count-square-submatrices-with-all-ones) |
@@ -115,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0198-house-robber](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0213-house-robber-ii) |
+| [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0931-minimum-falling-path-sum](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0931-minimum-falling-path-sum) |
 | [0940-distinct-subsequences-ii](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0940-distinct-subsequences-ii) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/1277-count-square-submatrices-with-all-ones) |
@@ -144,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+| [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 ## Combinatorics
 |  |

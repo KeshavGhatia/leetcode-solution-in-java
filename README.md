@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0835-image-overlap](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0835-image-overlap) |
 | [0931-minimum-falling-path-sum](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0931-minimum-falling-path-sum) |
+| [1049-last-stone-weight-ii](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/1049-last-stone-weight-ii) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1463-cherry-pickup-ii](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/1463-cherry-pickup-ii) |
 | [3483-unique-3-digit-even-numbers](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/3483-unique-3-digit-even-numbers) |
@@ -123,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0931-minimum-falling-path-sum](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0931-minimum-falling-path-sum) |
 | [0940-distinct-subsequences-ii](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0940-distinct-subsequences-ii) |
+| [1049-last-stone-weight-ii](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/1049-last-stone-weight-ii) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1463-cherry-pickup-ii](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/1463-cherry-pickup-ii) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
@@ -160,8 +162,10 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0416-partition-equal-subset-sum) |
+| [1049-last-stone-weight-ii](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/1049-last-stone-weight-ii) |
 ## 0-1 Knapsack
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0416-partition-equal-subset-sum) |
+| [1049-last-stone-weight-ii](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/1049-last-stone-weight-ii) |
 <!---LeetCode Topics End-->

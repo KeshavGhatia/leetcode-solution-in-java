@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0198-house-robber](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0213-house-robber-ii) |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
+| [0322-coin-change](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0416-partition-equal-subset-sum) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0835-image-overlap](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0835-image-overlap) |
@@ -96,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Breadth-First Search
 |  |
 | ------- |
+| [0322-coin-change](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0322-coin-change) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 ## Matrix
 |  |
@@ -120,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0198-house-robber](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0213-house-robber-ii) |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
+| [0322-coin-change](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0416-partition-equal-subset-sum) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0931-minimum-falling-path-sum](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0931-minimum-falling-path-sum) |
@@ -161,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Knapsack Problem
 |  |
 | ------- |
+| [0322-coin-change](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0416-partition-equal-subset-sum) |
 | [1049-last-stone-weight-ii](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/1049-last-stone-weight-ii) |
 ## 0-1 Knapsack
@@ -168,4 +172,8 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0416-partition-equal-subset-sum) |
 | [1049-last-stone-weight-ii](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/1049-last-stone-weight-ii) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->

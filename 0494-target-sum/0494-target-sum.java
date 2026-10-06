@@ -2,15 +2,20 @@ class Solution {
     public int findTargetSumWays(int[] nums, int target) {
         int n=nums.length,sum=0;
         for(int i=0;i<n;i++) sum+=nums[i];
-        int[][] dp=new int[n][2*sum+1];
-        for(int[] i : dp) Arrays.fill(i,-1);
-        return helper(n-1,sum,sum-target,nums,dp);
-    }
-    int helper(int ind,int target,int tar,int[] nums,int[][] dp){
-        if(ind==0) return ((target-nums[ind]==tar) ? 1 : 0) + ((target+nums[ind]==tar) ? 1 : 0);
-        if(dp[ind][target]!=-1) return dp[ind][target];
-        int pick_pos=helper(ind-1,target-nums[ind],tar,nums,dp);
-        int pick_neg=helper(ind-1,target+nums[ind],tar,nums,dp);
-        return dp[ind][target]=pick_pos+pick_neg;
+        if(target+sum<0 || (target+sum)%2!=0 || target>sum) return 0;
+        int[] prev=new int[sum+1];
+        if((target+sum)/2<=sum && (target+sum)/2>=0) prev[(target+sum)/2]++;
+        if(((target+sum)/2-nums[0])>=0) prev[(target+sum)/2-nums[0]]++;
+        for(int ind=1;ind<n;ind++){
+            int[] curr=new int[sum+1];
+            for(int Sp=0;Sp<=sum;Sp++){
+                int pick_pos=0;
+                if(Sp+nums[ind]<=sum) pick_pos=prev[Sp+nums[ind]];
+                int not_pick_pos=prev[Sp];
+                curr[Sp]=pick_pos+not_pick_pos;
+            }
+            for(int i=0;i<=sum;i++) prev[i]=curr[i];
+        }
+        return prev[0];
     }
 }

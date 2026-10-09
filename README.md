@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0516-longest-palindromic-subsequence](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0516-longest-palindromic-subsequence) |
 | [0940-distinct-subsequences-ii](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0940-distinct-subsequences-ii) |
 | [1048-longest-string-chain](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/1048-longest-string-chain) |
+| [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
 ## Prefix Sum
@@ -147,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1048-longest-string-chain](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/1048-longest-string-chain) |
 | [1049-last-stone-weight-ii](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/1049-last-stone-weight-ii) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/1277-count-square-submatrices-with-all-ones) |
+| [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [1463-cherry-pickup-ii](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/1463-cherry-pickup-ii) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 ## Memoization

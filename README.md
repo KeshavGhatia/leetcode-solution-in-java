@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0115-distinct-subsequences](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0115-distinct-subsequences) |
+| [0516-longest-palindromic-subsequence](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0516-longest-palindromic-subsequence) |
 | [0940-distinct-subsequences-ii](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0940-distinct-subsequences-ii) |
 | [1048-longest-string-chain](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/1048-longest-string-chain) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
@@ -137,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0368-largest-divisible-subset](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0368-largest-divisible-subset) |
 | [0416-partition-equal-subset-sum](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0494-target-sum) |
+| [0516-longest-palindromic-subsequence](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0516-longest-palindromic-subsequence) |
 | [0518-coin-change-ii](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0518-coin-change-ii) |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0673-number-of-longest-increasing-subsequence) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |

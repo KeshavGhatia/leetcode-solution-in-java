@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## String
 |  |
 | ------- |
+| [0044-wildcard-matching](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0044-wildcard-matching) |
 | [0072-edit-distance](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0072-edit-distance) |
 | [0115-distinct-subsequences](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0115-distinct-subsequences) |
 | [0516-longest-palindromic-subsequence](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0516-longest-palindromic-subsequence) |
@@ -126,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Dynamic Programming
 |  |
 | ------- |
+| [0044-wildcard-matching](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0044-wildcard-matching) |
 | [0062-unique-paths](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0063-unique-paths-ii) |
 | [0070-climbing-stairs](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0070-climbing-stairs) |
@@ -164,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Recursion
 |  |
 | ------- |
+| [0044-wildcard-matching](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0044-wildcard-matching) |
 | [3483-unique-3-digit-even-numbers](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/3483-unique-3-digit-even-numbers) |
 ## Enumeration
 |  |
@@ -181,6 +184,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Greedy
 |  |
 | ------- |
+| [0044-wildcard-matching](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0044-wildcard-matching) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |

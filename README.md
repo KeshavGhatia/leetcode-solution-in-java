@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0044-wildcard-matching](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0044-wildcard-matching) |
 | [0072-edit-distance](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0072-edit-distance) |
 | [0115-distinct-subsequences](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0115-distinct-subsequences) |
+| [0139-word-break](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0139-word-break) |
 | [0516-longest-palindromic-subsequence](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0516-longest-palindromic-subsequence) |
 | [0583-delete-operation-for-two-strings](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0583-delete-operation-for-two-strings) |
 | [0940-distinct-subsequences-ii](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0940-distinct-subsequences-ii) |
@@ -62,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0120-triangle](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0120-triangle) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
+| [0139-word-break](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0139-word-break) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0198-house-robber](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0213-house-robber-ii) |
@@ -90,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Hash Table
 |  |
 | ------- |
+| [0139-word-break](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0139-word-break) |
 | [1048-longest-string-chain](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/1048-longest-string-chain) |
 | [3483-unique-3-digit-even-numbers](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/3483-unique-3-digit-even-numbers) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/3532-path-existence-queries-in-a-graph-i) |
@@ -136,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0120-triangle](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0120-triangle) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
+| [0139-word-break](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0139-word-break) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0198-house-robber](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0213-house-robber-ii) |
@@ -163,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0070-climbing-stairs) |
+| [0139-word-break](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0139-word-break) |
 ## Recursion
 |  |
 | ------- |
@@ -238,4 +243,12 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0583-delete-operation-for-two-strings](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0583-delete-operation-for-two-strings) |
 | [1092-shortest-common-supersequence](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/1092-shortest-common-supersequence) |
+## Trie
+|  |
+| ------- |
+| [0139-word-break](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0139-word-break) |
+## Brute-Force Search
+|  |
+| ------- |
+| [0139-word-break](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0139-word-break) |
 <!---LeetCode Topics End-->

@@ -1,26 +1,21 @@
 class Solution {
     public boolean isMatch(String s, String p) {
         int n1=s.length(),n2=p.length();
-        int[][] dp=new int[n1+1][n2+1];
-        for(int[] i : dp) Arrays.fill(i,-1);
-        return helper(n1,n2,s,p,dp);
-    }
-    boolean helper(int ind1,int ind2,String s,String p,int[][] dp){
-        if(ind1==0 || ind2==0){
-            if(ind1==0 && ind2==0) return true;
-            if(ind1==0){
-                while(ind2!=0 && p.charAt(ind2-1)=='*') ind2--; 
-                return ind2==0 ? true : false;
+        boolean[] prev=new boolean[n2+1];
+        prev[0]=true;
+        for(int i=1;i<=n2;i++){if(p.charAt(i-1)=='*') prev[i]=true; else break;}
+        for(int ind1=1;ind1<=n1;ind1++){
+            boolean[] curr=new boolean[n2+1];
+            for(int ind2=1;ind2<=n2;ind2++){
+                boolean match=false,not_match=false;
+                if(s.charAt(ind1-1)==p.charAt(ind2-1) || p.charAt(ind2-1)=='?') match=prev[ind2-1];
+                else if(p.charAt(ind2-1)=='*'){
+                not_match=prev[ind2-1] || curr[ind2-1] || prev[ind2];
+                }
+                curr[ind2]=match || not_match;
             }
-            return false;
+            for(int i=0;i<=n2;i++) prev[i]=curr[i];
         }
-        if(dp[ind1][ind2]!=-1) return dp[ind1][ind2]==0 ? false : true;
-        boolean match=false,not_match=false;
-        if(s.charAt(ind1-1)==p.charAt(ind2-1) || p.charAt(ind2-1)=='?') match=helper(ind1-1,ind2-1,s,p,dp);
-        else if(p.charAt(ind2-1)=='*'){
-            not_match=helper(ind1-1,ind2-1,s,p,dp) || helper(ind1,ind2-1,s,p,dp) || helper(ind1-1,ind2,s,p,dp);
-        }
-        dp[ind1][ind2]=(match || not_match)==true ? 1 : 0;
-        return match || not_match;
+        return prev[n2];
     }
 }

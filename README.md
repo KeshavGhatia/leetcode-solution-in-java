@@ -80,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0835-image-overlap](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0835-image-overlap) |
 | [0931-minimum-falling-path-sum](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0931-minimum-falling-path-sum) |
+| [1043-partition-array-for-maximum-sum](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/1043-partition-array-for-maximum-sum) |
 | [1048-longest-string-chain](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/1048-longest-string-chain) |
 | [1049-last-stone-weight-ii](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/1049-last-stone-weight-ii) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/1277-count-square-submatrices-with-all-ones) |
@@ -160,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0931-minimum-falling-path-sum](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0931-minimum-falling-path-sum) |
 | [0940-distinct-subsequences-ii](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0940-distinct-subsequences-ii) |
+| [1043-partition-array-for-maximum-sum](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/1043-partition-array-for-maximum-sum) |
 | [1048-longest-string-chain](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/1048-longest-string-chain) |
 | [1049-last-stone-weight-ii](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/1049-last-stone-weight-ii) |
 | [1092-shortest-common-supersequence](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/1092-shortest-common-supersequence) |

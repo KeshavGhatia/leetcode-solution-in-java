@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0115-distinct-subsequences](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0115-distinct-subsequences) |
 | [0132-palindrome-partitioning-ii](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0132-palindrome-partitioning-ii) |
 | [0139-word-break](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0139-word-break) |
+| [0208-implement-trie-prefix-tree](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0208-implement-trie-prefix-tree) |
 | [0516-longest-palindromic-subsequence](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0516-longest-palindromic-subsequence) |
 | [0583-delete-operation-for-two-strings](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0583-delete-operation-for-two-strings) |
 | [0940-distinct-subsequences-ii](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0940-distinct-subsequences-ii) |
@@ -97,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0139-word-break](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0139-word-break) |
+| [0208-implement-trie-prefix-tree](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0208-implement-trie-prefix-tree) |
 | [1048-longest-string-chain](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/1048-longest-string-chain) |
 | [3483-unique-3-digit-even-numbers](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/3483-unique-3-digit-even-numbers) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/3532-path-existence-queries-in-a-graph-i) |
@@ -256,8 +258,13 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0139-word-break](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0139-word-break) |
+| [0208-implement-trie-prefix-tree](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0208-implement-trie-prefix-tree) |
 ## Brute-Force Search
 |  |
 | ------- |
 | [0139-word-break](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0139-word-break) |
+## Design
+|  |
+| ------- |
+| [0208-implement-trie-prefix-tree](https://github.com/KeshavGhatia/leetcode-solution-in-java/tree/master/0208-implement-trie-prefix-tree) |
 <!---LeetCode Topics End-->
